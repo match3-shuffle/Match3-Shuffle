@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Match3 Shuffle</string>
+    <string name="title_match3_shuffle">Match3 Shuffle</string>
+    <string name="subtitle_arcade">NEON GEM ARCADE</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_combo">COMBO</string>
+    <string name="label_shuffles">SHUFFLES</string>
+    <string name="label_ai_live">TF·AI LIVE</string>
+    <string name="label_anti_cheat_verified">VERIFIED</string>
+    <string name="cd_download_offline_html">Download offline HTML version</string>
+    <string name="cd_new_game">Start new game</string>
+    <string name="cd_rules_info">Game rules and AI info</string>
+    <string name="cd_sound_toggle">Toggle haptic feedback</string>
+    <string name="msg_smart_shuffle">AI SMART SHUFFLE</string>
+    <string name="msg_html_saved">Saved offline HTML version</string>
+    <string name="msg_html_save_failed">Could not save offline HTML file</string>
+    <string name="msg_integrity_reset">Saved high score failed integrity check and was reset</string>
+</resources>
