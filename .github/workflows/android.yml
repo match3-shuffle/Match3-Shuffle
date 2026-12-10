@@ -12,18 +12,17 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v6
 
-      - name: Set up JDK 17
+      - name: Set up JDK 21
         uses: actions/setup-java@v6
         with:
-          java-version: '17'
+          java-version: '21'
           distribution: 'temurin'
+          cache: 'gradle'
 
-      - name: Make gradlew executable and verify project layout
-        run: |
-          chmod +x gradlew
-          ls -la gradlew gradle/wrapper app/build.gradle.kts
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
 
-      - name: Run unit tests and debug build
-        run: ./gradlew testDebugUnitTest assembleDebug --info --stacktrace
+      - name: Run unit tests and assemble debug build
+        run: ./gradlew testDebugUnitTest assembleDebug --stacktrace
