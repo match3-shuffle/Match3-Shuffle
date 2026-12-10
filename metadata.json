@@ -1,6 +1,6 @@
 {
   "name": "Match3 Shuffle",
-  "description": "Sleek dark neon 8x8 Bejeweled-style gem match-three arcade game powered by on-device LiteRT smart shuffle, strict anti-cheat, and offline HTML export.",
+  "description": "Sleek dark neon 8x8 Bejeweled-style fruit match-three arcade game powered by on-device LiteRT smart shuffle, strict anti-cheat, and offline HTML export.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -531,7 +531,7 @@ private fun DrawScope.drawAmberBrilliantCircle(cx: Float, cy: Float, r: Float) {
         Offset(cx + (cos(ang) * rad).toFloat(), cy + (sin(ang) * rad).toFloat())
     }
     val tablePts = (0 until 8).map { i ->
-        val ang = Math.toRadians(i * 45 - 67.5)
+        val ang = Math.toRadians((i * 45 - 67.5).toDouble())
         Offset(cx + (cos(ang) * rad * 0.54f).toFloat(), cy + (sin(ang) * rad * 0.54f).toFloat())
     }
 
